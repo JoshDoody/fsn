@@ -11,7 +11,7 @@
           <p class="text-xl pb-6 pr-12">{{ page.subhead }}</p>
         {% endif %}
         {% if page.ctaUrl %}
-          <p><a href="{{ page.ctaUrl }}" class="btn-primary btn">{{ page.ctaText }}</a></p>
+          <p><a {% if page.ctaUrl contains 'savvycal.com' %}data-savvycal-embed {% endif %}href="{{ page.ctaUrl }}" class="btn-primary btn">{{ page.ctaText }}</a></p>
         {% elsif page.layout == "book" %}
           <p><a class="btn-primary btn btn-access-tag">{{ page.ctaText }}</a></p>
         {% endif %}
