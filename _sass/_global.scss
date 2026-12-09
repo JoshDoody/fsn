@@ -165,7 +165,10 @@ ul {
       // display: flex;
       // display: inline-block;
       .fas {
-        background-color: $brand-secondary;
+        // A gold dot a little smaller than the white circle icon drawn over it,
+        // so it shows only through the check or arrow and never around the edge
+        // (the free Font Awesome glyph sits ~1px lower than the Pro one did).
+        background: radial-gradient(circle closest-side, $brand-secondary 72%, transparent 76%);
         border-radius: 50%;
         height: 22px;
         width: 22px;
